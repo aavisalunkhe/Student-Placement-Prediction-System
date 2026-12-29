@@ -1,0 +1,27 @@
+column,subject,model_role
+student_id,Identifier,"Identifier, excluded"
+age,Personal background,Predictor
+gender,Personal background,Predictor
+cgpa,Academic performance,Predictor
+branch,Academic background,Predictor
+college_tier,Academic background,Predictor
+internships_count,Career preparation,Predictor
+projects_count,Career preparation,Predictor
+certifications_count,Career preparation,Predictor
+coding_skill_score,Technical ability,Predictor
+aptitude_score,Aptitude and reasoning,Predictor
+communication_skill_score,Communication,Predictor
+logical_reasoning_score,Aptitude and reasoning,Predictor
+hackathons_participated,Career preparation,Predictor
+github_repos,Career preparation,Predictor
+linkedin_connections,Career preparation,Predictor
+mock_interview_score,Career preparation,Predictor
+attendance_percentage,Academic performance,Predictor
+backlogs,Academic performance,Predictor
+extracurricular_score,Personal development,Predictor
+leadership_score,Personal development,Predictor
+volunteer_experience,Personal development,Predictor
+sleep_hours,Personal habits,Predictor
+study_hours_per_day,Personal habits,Predictor
+placement_status,Prediction target,Target
+salary_package_lpa,Post-placement outcome,"Post-placement outcome, excluded"

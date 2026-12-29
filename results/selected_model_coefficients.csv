@@ -1,0 +1,33 @@
+feature,type,coefficient,absolute_coefficient
+backlogs,numeric,-0.172713,0.172713
+internships_count,numeric,0.128349,0.128349
+projects_count,numeric,0.126303,0.126303
+coding_skill_score,numeric,0.106359,0.106359
+mock_interview_score,numeric,0.094287,0.094287
+logical_reasoning_score,numeric,0.073889,0.073889
+aptitude_score,numeric,0.066457,0.066457
+communication_skill_score,numeric,0.062125,0.062125
+leadership_score,numeric,0.046630,0.046630
+extracurricular_score,numeric,0.040601,0.040601
+gender_Male,category indicator,0.039659,0.039659
+volunteer_experience_Yes,category indicator,0.037864,0.037864
+volunteer_experience_No,category indicator,0.035476,0.035476
+branch_Civil,category indicator,0.034626,0.034626
+gender_Female,category indicator,0.033680,0.033680
+college_tier_Tier 3,category indicator,0.029182,0.029182
+cgpa,numeric,0.026770,0.026770
+branch_CSE,category indicator,0.023155,0.023155
+college_tier_Tier 1,category indicator,0.022927,0.022927
+branch_Mechanical,category indicator,0.021500,0.021500
+college_tier_Tier 2,category indicator,0.021231,0.021231
+attendance_percentage,numeric,-0.020547,0.020547
+branch_ECE,category indicator,-0.016352,0.016352
+branch_EEE,category indicator,0.015380,0.015380
+sleep_hours,numeric,-0.014828,0.014828
+certifications_count,numeric,-0.012991,0.012991
+github_repos,numeric,0.012566,0.012566
+hackathons_participated,numeric,0.007195,0.007195
+linkedin_connections,numeric,0.005821,0.005821
+branch_IT,category indicator,-0.004970,0.004970
+age,numeric,0.004921,0.004921
+study_hours_per_day,numeric,-0.002207,0.002207

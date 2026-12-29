@@ -1,0 +1,5 @@
+model,scaled_macro_f1,unscaled_macro_f1,scaled_recall_not_placed,unscaled_recall_not_placed,convergence_warnings
+Logistic Regression,0.536011,0.536324,0.326197,0.325237,1
+Random Forest,0.515818,0.514518,0.267188,0.265816,0
+Support Vector Machine,0.535485,0.534772,0.321531,0.320708,0
+K-Nearest Neighbors,0.520601,0.505964,0.372856,0.357486,0

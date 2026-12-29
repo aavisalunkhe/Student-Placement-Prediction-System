@@ -1,0 +1,14 @@
+feature,category,students,placed_rate
+gender,Female,39972,0.543831
+gender,Male,60028,0.545096
+branch,CSE,34818,0.546441
+branch,Civil,10021,0.551741
+branch,ECE,14908,0.541052
+branch,EEE,10177,0.543186
+branch,IT,19999,0.543027
+branch,Mechanical,10077,0.540836
+college_tier,Tier 1,20161,0.545013
+college_tier,Tier 2,49955,0.542849
+college_tier,Tier 3,29884,0.547216
+volunteer_experience,No,59963,0.544086
+volunteer_experience,Yes,40037,0.545346

@@ -1,0 +1,4 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{""model__C"": 0.1}",0.532933,0.005688,3
+"{""model__C"": 1.0}",0.533037,0.006005,2
+"{""model__C"": 10.0}",0.533225,0.005904,1

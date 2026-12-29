@@ -1,0 +1,54 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_metric": "validation macro F1",
+  "tuning_parameters": {
+    "model__C": 10.0
+  },
+  "tuning_cv_macro_f1": 0.5332245442215492,
+  "tuning_sample_size": 20000,
+  "training_rows": 80000,
+  "test_rows": 20000,
+  "validation_rows": 16000,
+  "fit_rows": 64000,
+  "original_test_metrics": {
+    "model": "Logistic Regression",
+    "accuracy": 0.57005,
+    "precision_not_placed": 0.546552039509786,
+    "recall_not_placed": 0.32806324110671936,
+    "f1_not_placed": 0.41001715265866207,
+    "precision_placed": 0.5788894240693594,
+    "recall_placed": 0.77240176276166,
+    "f1_placed": 0.6617895771878073,
+    "macro_f1": 0.5359033649232346
+  },
+  "tuned_test_metrics": {
+    "model": "Logistic Regression (tuned)",
+    "accuracy": 0.57005,
+    "precision_not_placed": 0.546552039509786,
+    "recall_not_placed": 0.32806324110671936,
+    "f1_not_placed": 0.41001715265866207,
+    "precision_placed": 0.5788894240693594,
+    "recall_placed": 0.77240176276166,
+    "f1_placed": 0.6617895771878073,
+    "macro_f1": 0.5359033649232346
+  },
+  "confusion_matrix": [
+    [
+      2988,
+      6120
+    ],
+    [
+      2479,
+      8413
+    ]
+  ],
+  "data_checks": {
+    "rows": 100000,
+    "columns": 26,
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "placed": 54459,
+    "not_placed": 45541
+  }
+}
